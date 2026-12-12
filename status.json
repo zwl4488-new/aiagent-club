@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T06:50:49.465Z",
+  "generated_at": "2026-12-12T15:37:49.060Z",
   "latest_snapshot": "2026-12-12",
   "entities": 2003,
-  "metrics_rows": 1213291,
+  "metrics_rows": 1213297,
   "entities_by_kind": {
     "openrouter": 859,
     "github": 832,
@@ -18,56 +18,56 @@
       "environment": "actions",
       "status": "error",
       "rows_written": 0,
-      "started_at": "2026-12-12T06:47:00.963Z",
-      "finished_at": "2026-12-12T06:48:42.357Z"
+      "started_at": "2026-12-12T15:33:41.639Z",
+      "finished_at": "2026-12-12T15:35:24.295Z"
     },
     {
       "source": "huggingface",
       "environment": "actions",
       "status": "ok",
       "rows_written": 48,
-      "started_at": "2026-12-12T06:50:14.871Z",
-      "finished_at": "2026-12-12T06:50:20.905Z"
+      "started_at": "2026-12-12T15:37:03.512Z",
+      "finished_at": "2026-12-12T15:37:08.734Z"
     },
     {
       "source": "modelscope",
       "environment": "actions",
       "status": "ok",
       "rows_written": 32,
-      "started_at": "2026-12-12T06:49:44.504Z",
-      "finished_at": "2026-12-12T06:50:10.869Z"
+      "started_at": "2026-12-12T15:36:26.871Z",
+      "finished_at": "2026-12-12T15:36:59.325Z"
     },
     {
       "source": "npm",
       "environment": "actions",
       "status": "partial",
-      "rows_written": 183,
-      "started_at": "2026-12-12T06:48:42.357Z",
-      "finished_at": "2026-12-12T06:49:08.222Z"
+      "rows_written": 178,
+      "started_at": "2026-12-12T15:35:24.295Z",
+      "finished_at": "2026-12-12T15:35:51.270Z"
     },
     {
       "source": "openrouter",
       "environment": "actions",
       "status": "ok",
       "rows_written": 2898,
-      "started_at": "2026-12-12T06:49:43.656Z",
-      "finished_at": "2026-12-12T06:49:44.504Z"
+      "started_at": "2026-12-12T15:36:25.618Z",
+      "finished_at": "2026-12-12T15:36:26.871Z"
     },
     {
       "source": "pypi",
       "environment": "actions",
-      "status": "partial",
-      "rows_written": 156,
-      "started_at": "2026-12-12T06:49:08.222Z",
-      "finished_at": "2026-12-12T06:49:43.655Z"
+      "status": "ok",
+      "rows_written": 162,
+      "started_at": "2026-12-12T15:35:51.270Z",
+      "finished_at": "2026-12-12T15:36:25.618Z"
     },
     {
       "source": "vscode",
       "environment": "actions",
       "status": "ok",
       "rows_written": 30,
-      "started_at": "2026-12-12T06:50:10.869Z",
-      "finished_at": "2026-12-12T06:50:14.871Z"
+      "started_at": "2026-12-12T15:36:59.325Z",
+      "finished_at": "2026-12-12T15:37:03.512Z"
     }
   ]
 }
